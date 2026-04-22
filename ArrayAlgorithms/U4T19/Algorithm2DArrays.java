@@ -70,7 +70,7 @@ public class Algorithm2DArrays {
             }
         }
         return false;
-    } //d
+    }
 
     public static boolean magicSquare(int[][] arr) {
         int rcount = 0;
